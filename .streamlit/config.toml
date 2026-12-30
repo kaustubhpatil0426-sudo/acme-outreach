@@ -1,0 +1,79 @@
+# Acme Outreach theme: indigo brand accent, dark navy side panel, rounded cards.
+# Light and dark both styled; users can switch in the app's Settings menu (top right ⋮).
+
+[theme]
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseRadius = "12px"
+buttonRadius = "10px"
+headingFontSizes = ["34px", "26px", "21px", "18px", "16px", "14px"]
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+showWidgetBorder = true
+showSidebarBorder = false
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#F7F8FC"
+secondaryBackgroundColor = "#EEF0FA"
+textColor = "#0F172A"
+linkColor = "#4338CA"
+borderColor = "#DDE1F0"
+codeBackgroundColor = "#EEF0FA"
+codeTextColor = "#3730A3"
+blueColor = "#2563EB"
+greenColor = "#16A34A"
+redColor = "#DC2626"
+yellowColor = "#CA8A04"
+orangeColor = "#EA580C"
+violetColor = "#7C3AED"
+dataframeBorderColor = "#DDE1F0"
+dataframeHeaderBackgroundColor = "#EEF0FA"
+
+[theme.dark]
+primaryColor = "#6366F1"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#151B2E"
+textColor = "#E8EAF6"
+linkColor = "#A5B4FC"
+borderColor = "#262E48"
+codeBackgroundColor = "#151B2E"
+codeTextColor = "#C7D2FE"
+blueColor = "#60A5FA"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+dataframeBorderColor = "#262E48"
+dataframeHeaderBackgroundColor = "#151B2E"
+dataframeHeaderTextColor = "#E8EAF6"
+
+# Dark navy side panel in both modes (full contrast set, not only the background)
+[theme.light.sidebar]
+backgroundColor = "#111833"
+secondaryBackgroundColor = "#1B2445"
+codeBackgroundColor = "#1B2445"
+textColor = "#E8EAF6"
+codeTextColor = "#C7D2FE"
+borderColor = "#2A3560"
+primaryColor = "#818CF8"
+linkColor = "#A5B4FC"
+dataframeHeaderBackgroundColor = "#1B2445"
+dataframeBorderColor = "#2A3560"
+
+[theme.dark.sidebar]
+backgroundColor = "#070B17"
+secondaryBackgroundColor = "#121931"
+codeBackgroundColor = "#121931"
+textColor = "#E8EAF6"
+codeTextColor = "#C7D2FE"
+borderColor = "#1F2945"
+primaryColor = "#818CF8"
+linkColor = "#A5B4FC"
+dataframeHeaderBackgroundColor = "#121931"
+dataframeBorderColor = "#1F2945"

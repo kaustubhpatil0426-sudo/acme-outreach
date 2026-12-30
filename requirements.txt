@@ -1,0 +1,9 @@
+streamlit>=1.57
+pandas
+openpyxl
+requests
+beautifulsoup4
+anthropic
+pydantic
+python-dotenv
+altair
